@@ -1,0 +1,26 @@
+[
+    {
+        "ID": 1,
+        "Name": "Shiva",
+        "Total": 263,
+        "Grade": "A",
+        "Email": "Sincere@april.biz",
+        "City": "Gwenborough"
+    },
+    {
+        "ID": 2,
+        "Name": "Mani",
+        "Total": 225,
+        "Grade": "B",
+        "Email": "Shanna@melissa.tv",
+        "City": "Wisokyburgh"
+    },
+    {
+        "ID": 3,
+        "Name": "Ravi",
+        "Total": 180,
+        "Grade": "C",
+        "Email": "Nathan@yesenia.net",
+        "City": "McKenziehaven"
+    }
+]
